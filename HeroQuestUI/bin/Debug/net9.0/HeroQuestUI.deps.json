@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "HeroQuestUI/1.0.0": {
+        "runtime": {
+          "HeroQuestUI.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "HeroQuestUI/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

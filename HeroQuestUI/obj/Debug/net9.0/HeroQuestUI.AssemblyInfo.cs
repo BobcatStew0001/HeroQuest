@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HeroQuestUI")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+34c59123adc5cfc26cffeac77a5902c884b6e98c")]
 [assembly: System.Reflection.AssemblyProductAttribute("HeroQuestUI")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HeroQuestUI")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

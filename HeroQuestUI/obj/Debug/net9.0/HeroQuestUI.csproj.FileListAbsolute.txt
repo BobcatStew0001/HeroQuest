@@ -1,0 +1,15 @@
+C:\Users\brown\OneDrive\Documents\ReposCSharp\HeroQuest\HeroQuestUI\obj\Debug\net9.0\HeroQuestUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brown\OneDrive\Documents\ReposCSharp\HeroQuest\HeroQuestUI\obj\Debug\net9.0\HeroQuestUI.AssemblyInfoInputs.cache
+C:\Users\brown\OneDrive\Documents\ReposCSharp\HeroQuest\HeroQuestUI\obj\Debug\net9.0\HeroQuestUI.AssemblyInfo.cs
+C:\Users\brown\OneDrive\Documents\ReposCSharp\HeroQuest\HeroQuestUI\obj\Debug\net9.0\HeroQuestUI.csproj.CoreCompileInputs.cache
+C:\Users\brown\OneDrive\Documents\ReposCSharp\HeroQuest\HeroQuestUI\obj\Debug\net9.0\HeroQuestUI.sourcelink.json
+C:\Users\brown\OneDrive\Documents\ReposCSharp\HeroQuest\HeroQuestUI\bin\Debug\net9.0\HeroQuestUI.exe
+C:\Users\brown\OneDrive\Documents\ReposCSharp\HeroQuest\HeroQuestUI\bin\Debug\net9.0\HeroQuestUI.deps.json
+C:\Users\brown\OneDrive\Documents\ReposCSharp\HeroQuest\HeroQuestUI\bin\Debug\net9.0\HeroQuestUI.runtimeconfig.json
+C:\Users\brown\OneDrive\Documents\ReposCSharp\HeroQuest\HeroQuestUI\bin\Debug\net9.0\HeroQuestUI.dll
+C:\Users\brown\OneDrive\Documents\ReposCSharp\HeroQuest\HeroQuestUI\bin\Debug\net9.0\HeroQuestUI.pdb
+C:\Users\brown\OneDrive\Documents\ReposCSharp\HeroQuest\HeroQuestUI\obj\Debug\net9.0\HeroQuestUI.dll
+C:\Users\brown\OneDrive\Documents\ReposCSharp\HeroQuest\HeroQuestUI\obj\Debug\net9.0\refint\HeroQuestUI.dll
+C:\Users\brown\OneDrive\Documents\ReposCSharp\HeroQuest\HeroQuestUI\obj\Debug\net9.0\HeroQuestUI.pdb
+C:\Users\brown\OneDrive\Documents\ReposCSharp\HeroQuest\HeroQuestUI\obj\Debug\net9.0\HeroQuestUI.genruntimeconfig.cache
+C:\Users\brown\OneDrive\Documents\ReposCSharp\HeroQuest\HeroQuestUI\obj\Debug\net9.0\ref\HeroQuestUI.dll

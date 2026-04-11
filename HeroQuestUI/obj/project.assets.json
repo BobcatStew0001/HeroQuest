@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\brown\\OneDrive\\Documents\\ReposCSharp\\AAUdemy Notes\\HeroQuest\\HeroQuestUI\\HeroQuestUI.csproj",
+      "projectUniqueName": "C:\\Users\\brown\\OneDrive\\Documents\\ReposCSharp\\HeroQuest\\HeroQuestUI\\HeroQuestUI.csproj",
       "projectName": "HeroQuestUI",
-      "projectPath": "C:\\Users\\brown\\OneDrive\\Documents\\ReposCSharp\\AAUdemy Notes\\HeroQuest\\HeroQuestUI\\HeroQuestUI.csproj",
+      "projectPath": "C:\\Users\\brown\\OneDrive\\Documents\\ReposCSharp\\HeroQuest\\HeroQuestUI\\HeroQuestUI.csproj",
       "packagesPath": "C:\\Users\\brown\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\brown\\OneDrive\\Documents\\ReposCSharp\\AAUdemy Notes\\HeroQuest\\HeroQuestUI\\obj\\",
+      "outputPath": "C:\\Users\\brown\\OneDrive\\Documents\\ReposCSharp\\HeroQuest\\HeroQuestUI\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\brown\\AppData\\Roaming\\NuGet\\NuGet.Config"
